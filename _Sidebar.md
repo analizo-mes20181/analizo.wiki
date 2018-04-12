@@ -4,4 +4,4 @@
  * [:page_facing_up: Política de Branchs][Política de Branchs]
 
 
-[Política de Branchs]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
+[Política de Branchs]:https://github.com/analizo-mes20181/analizo/wiki/Pol%C3%ADtica-de-Branchs
