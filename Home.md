@@ -1,1 +1,1 @@
-Welcome to the analizo wiki!
+Wiki para organização do grupo de contribuição ao Analizo, através da disciplina de GCES. 
