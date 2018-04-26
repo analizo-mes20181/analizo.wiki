@@ -2,6 +2,8 @@
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Política de Branchs][Política de Branchs]
+ * [:page_facing_up: Resultados Sprint 2][Resultados Sprint 2]
 
 
 [Política de Branchs]:https://github.com/analizo-mes20181/analizo/wiki/Pol%C3%ADtica-de-Branchs
+[Resultados Sprint 2]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Sprint-2
