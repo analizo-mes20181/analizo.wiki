@@ -17,3 +17,9 @@ Com essas issues concluídas, ficam restando somente mais duas para que essa [mi
   * O Joênio está cuidando dessa issue;
 * [analizo reports modules that don't exist](https://github.com/analizo/analizo/issues/122);
   * O Joênio decidiu que essa ficaria para a próxima milestone/release do Analizo;
+
+### Problemas
+
+Na Sprint passada, um Pull Request foi enviado para o DoxyParser e foi aceito, de modo que foi lançada uma nova versão deste, contudo a imagem do Docker para o ambiente de desenvolvimento do Analizo utiliza sempre a mesma versão do DoxyParser após se utilizar o comando `docker build` nesta imagem.
+
+Com isso, alguns testes estavam quebrando em ambientes diferentes da equipe durante muito tempo da Sprint, até que notamos esta peculiaridade e o problema de ambiente foi consertado.
