@@ -1,4 +1,8 @@
-## Issues Planejadas
+## Introdução
+
+O planejamento do projeto [Analizo] para a disciplina de GCES é feito por milestones. Isto acontece por conta da facilidade de se gerar uma nova release a cada mês, além de facilitar para o trabalho dos desenvolvedores, já que a maior parte das issues exige um nível de _debug_ que vai além do período de uma sprint, o que torna muito difícil finalizar uma única issue em uma única sprint.
+
+## Issues da Milestone
 
 | Issue | Membros Alocados |
 |:--:|:--:|
