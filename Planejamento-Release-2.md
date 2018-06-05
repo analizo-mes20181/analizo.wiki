@@ -18,18 +18,18 @@ O planejamento do projeto [Analizo] para a disciplina de GCES é feito por miles
 | Issue | Membros Alocados | Resultado |
 |:--:|:--:|:--:|
 |[#91 - Wrong cyclomatic complexity return when C code has a ternary conditional operator][#91]| Roger Lenke  | Não foi possível terminar a issue na primeira sprint. Apesar disso, houveram avanços no debug do problema, de maneira que foi identificado que o bug relatado é, na realidade, uma limitação do [doxygen]|
-|[#79 - New "doxyparse 1.8.10" (not released yet) detects invalid references to function][#79] | Matheus e Henrique | O problema foi corrigido e o [pull request][PR#8] aberto, porém o meta-coach pediu para que os responsáveis pela issue realizassem testes no lado do analizo para garantir que o problema não se repita em novas versões. |
+|[#79 - New "doxyparse 1.8.10" (not released yet) detects invalid references to function][#79] | Matheus & Henrique | O problema foi corrigido e o [pull request][PR#8] aberto, porém o meta-coach pediu para que os responsáveis pela issue realizassem testes no lado do analizo para garantir que o problema não se repita em novas versões. |
 |[#83 - doxyparse 1.8.11 doesn't report dependencies in same file][#83]| Igor Marciano | |
-|[#127 ACC metric calculation taking too long][#127]||
+|[#127 ACC metric calculation taking too long][#127]|Allan & Lucas ||
 
 ### Sprint 2
 
 | Issue | Membros Alocados | Resultado |
 |:--:|:--:|:--:|
 |[#91 - Wrong cyclomatic complexity return when C code has a ternary conditional operator][#91]| Roger Lenke  | Não foi possível terminar a issue na segunda sprint. Foi aberta uma issue no [bugzilla] do doxygen de maneira a relatar os problemas para os desenvolvedores dele. Também foi sugerida uma solução paleativa, que resolve o problema para ternários únicos, na issue do bugzilla.|
-|[#79 - New "doxyparse 1.8.10" (not released yet) detects invalid references to function][#79] | Matheus e Henrique | |
+|[#79 - New "doxyparse 1.8.10" (not released yet) detects invalid references to function][#79] | Matheus & Henrique | |
 |[#83 - doxyparse 1.8.11 doesn't report dependencies in same file][#83]| Igor Marciano | |
-|[#127 ACC metric calculation taking too long][#127]||
+|[#127 ACC metric calculation taking too long][#127]| Allan & Lucas ||
 
 
 ---
