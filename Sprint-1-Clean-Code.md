@@ -1,8 +1,8 @@
-## Introdução
+## 1. Introdução
 
 Devido ao foco do repositório oficial do [analizo] em melhorar a estabilidade e a confiabilidade do software, a aplicação de técnicas de clean code e solid se torna de baixa prioridade. Por este motivo, a equipe resolveu obter apoio em artigos que relacionam [métricas de código e a implementação de clean code], com o objetivo de mostrar quais os benefícios e quais métricas podem ser melhoradas com a aplicação destas técnicas.
 
-## Abordagem 
+## 2. Abordagem 
 
 A equipe optou por escolher seis arquivos do código fonte do analizo para poder aplicar as técnicas e coletar possíveis métricas. Os arquivos foram escolhidos, inicialmente, com base em seu tamanho e número de métodos.
 
@@ -17,10 +17,10 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 
 Em cada arquivo, o integrante especificado deve utilizar uma das duas possíveis soluções para decidir em qual trecho do código serão aplicadas técnicas de clean code. É importante dizer que isso **não** impede o desenvolvedor de alterar outros trechos que não se encaixem nas perspectivas abaixo, caso julgue necessário.
 
-### Abordagem 1
+### 2.1 Abordagem 1
 
 Os desenvolvedores que utilizarem da primeira abordagem devem aplicar mudanças em trechos de código os quais correspondem aos cenários indicados [neste artigo]. É importante fazer uso do [template para primeira abordagem] para indicar como o trecho escolhido se qualifica no cenário descrito no artigo, quais são as modificações que são indicadas, quais foram aplicadas, e quais métricas devem melhorar com a refatoração.
 
-### Abordagem 2
+### 2.2 Abordagem 2
 
 Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum módulo ou ferramenta para calcular métricas de código relativas ao arquivo ao qual foram alocados. Com base nisso, devem fazer quaisquer refatorações que tenham como benefício a melhoria de alguma métrica, de maneira que no [template para segunda abordagem] seja descrito quais são as métricas escolhidas, quais são os cenários que influenciam nesta métrica, qual o valor da métrica antes da refatoração, e qual o valor da métrica depois da refatoração.
