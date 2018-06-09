@@ -8,12 +8,12 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 
 | Integrante | Arquivo escolhido |
 |:--:|:--:|
-|||
-|||
-|||
-|||
-|||
-|||
+||[Doxyparse.pm]|
+||[AfferentConnections.pm]|
+||[EvolutionMatrix.pm]|
+||[Metrics.pm]|
+||[CouplingBetweenObjects.pm]|
+||[Client.pm]|
 
 Em cada arquivo, o integrante especificado deve utilizar uma das duas possíveis soluções para decidir em qual trecho do código serão aplicadas técnicas de clean code. É importante dizer que isso **não** impede o desenvolvedor de alterar outros trechos que não se encaixem nas perspectivas abaixo, caso julgue necessário.
 
@@ -29,3 +29,10 @@ Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum 
 [clean-code]:https://aprender.ead.unb.br/pluginfile.php/292615/mod_resource/content/2/CodigoLimpo-Monografia.pdf
 [template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-primeira-abordagem
 [template para segunda abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-segunda-abordagem
+[Doxyparse.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Extractor/Doxyparse.pm
+[AfferentConnections.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Metric/AfferentConnections.pm
+[Extractor.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Extractor.pm
+[Metrics.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Metrics.pm
+[CouplingBetweenObjects.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Metric/CouplingBetweenObjects.pm
+[EvolutionMatrix.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/EvolutionMatrix.pm
+[Client.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Filter/Client.pm
