@@ -12,7 +12,7 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 ||[AfferentConnections.pm]|
 ||[EvolutionMatrix.pm]|
 ||[Metrics.pm]|
-||[CouplingBetweenObjects.pm]|
+|Igor Gabriel|[CouplingBetweenObjects.pm]|
 ||[Client.pm]|
 
 Em cada arquivo, o integrante especificado deve utilizar uma das duas possíveis soluções para decidir em qual trecho do código serão aplicadas técnicas de clean code. É importante dizer que isso **não** impede o desenvolvedor de alterar outros trechos que não se encaixem nas perspectivas abaixo, caso julgue necessário.
