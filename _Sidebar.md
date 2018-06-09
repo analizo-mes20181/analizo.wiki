@@ -6,9 +6,23 @@
  * [:page_facing_up: Planejamento Release 2][Planejamento Release 2]
 
 ## **:paperclip: Clean Code & Solid**
- * [:page_facing_up: Sprint 1][Sprint 1]
+ * [:page_facing_up: Planejamento Sprint 1][Sprint 1 Clean Code]
+   * Resultados
+      * [Allan Nobre][allan-sprint-1]
+      * [Henrique][henrique-sprint-1]
+      * [Igor Marciano][igor-sprint-1]
+      * [Lucas][lucas-sprint-1]
+      * [Matheus][matheus-sprint-1]
+      * [Roger][roger-sprint-1]
 
 [Política de Branchs]:https://github.com/analizo-mes20181/analizo/wiki/Pol%C3%ADtica-de-Branchs
 [Resultados Sprint 2]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Sprint-2
 [Planejamento Release 1]:https://github.com/analizo-mes20181/analizo/wiki/Planejamento-Release-1
 [Planejamento Release 2]:https://github.com/analizo-mes20181/analizo/wiki/Planejamento-Release-2
+[Sprint 1 Clean Code]:https://github.com/analizo-mes20181/analizo/wiki/Sprint-1-Clean-Code
+[allan-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[henrique-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[igor-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[lucas-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[matheus-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[roger-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
