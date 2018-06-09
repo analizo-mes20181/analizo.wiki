@@ -27,5 +27,5 @@ Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum 
 
 [analizo]:https://github.com/analizo/analizo
 [clean-code]:https://aprender.ead.unb.br/pluginfile.php/292615/mod_resource/content/2/CodigoLimpo-Monografia.pdf
-[template para primeira abordagem]: https://www.youtube.com/watch?v=kGiEdTu3BGE
-[template para segunda abordagem]:https://www.youtube.com/watch?v=smworYLyRmg
+[template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-primeira-abordagem
+[template para segunda abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-segunda-abordagem
