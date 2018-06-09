@@ -34,4 +34,4 @@
 [matheus-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [roger-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [Template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-primeira-abordagem
-[Template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-segunda-abordagem
+[Template para segunda abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-segunda-abordagem
