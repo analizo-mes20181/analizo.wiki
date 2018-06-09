@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-Devido ao foco do repositório oficial do [analizo] em melhorar a estabilidade e a confiabilidade do software, a aplicação de técnicas de clean code e solid se torna de baixa prioridade. Por este motivo, a equipe resolveu obter apoio em artigos que relacionam [métricas de código e a implementação de clean code], com o objetivo de mostrar quais os benefícios e quais métricas podem ser melhoradas com a aplicação destas técnicas.
+Devido ao foco do repositório oficial do [analizo] em melhorar a estabilidade e a confiabilidade do software, a aplicação de técnicas de clean code e solid se torna de baixa prioridade. Por este motivo, a equipe resolveu obter apoio em artigos que relacionam [métricas de código e a implementação de clean code][clean-code], com o objetivo de mostrar quais os benefícios e quais métricas podem ser melhoradas com a aplicação destas técnicas.
 
 ## 2. Abordagem 
 
@@ -19,8 +19,13 @@ Em cada arquivo, o integrante especificado deve utilizar uma das duas possíveis
 
 ### 2.1 Abordagem 1
 
-Os desenvolvedores que utilizarem da primeira abordagem devem aplicar mudanças em trechos de código os quais correspondem aos cenários indicados [neste artigo]. É importante fazer uso do [template para primeira abordagem] para indicar como o trecho escolhido se qualifica no cenário descrito no artigo, quais são as modificações que são indicadas, quais foram aplicadas, e quais métricas devem melhorar com a refatoração.
+Os desenvolvedores que utilizarem da primeira abordagem devem aplicar mudanças em trechos de código os quais correspondem aos cenários indicados [neste artigo][clean-code]. É importante fazer uso do [template para primeira abordagem] para indicar como o trecho escolhido se qualifica no cenário descrito no artigo, quais são as modificações que são indicadas, quais foram aplicadas, e quais métricas devem melhorar com a refatoração.
 
 ### 2.2 Abordagem 2
 
 Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum módulo ou ferramenta para calcular métricas de código relativas ao arquivo ao qual foram alocados. Com base nisso, devem fazer quaisquer refatorações que tenham como benefício a melhoria de alguma métrica, de maneira que no [template para segunda abordagem] seja descrito quais são as métricas escolhidas, quais são os cenários que influenciam nesta métrica, qual o valor da métrica antes da refatoração, e qual o valor da métrica depois da refatoração.
+
+[analizo]:https://github.com/analizo/analizo
+[clean-code]:https://aprender.ead.unb.br/pluginfile.php/292615/mod_resource/content/2/CodigoLimpo-Monografia.pdf
+[template para primeira abordagem]: https://www.youtube.com/watch?v=kGiEdTu3BGE
+[template para segunda abordagem]:https://www.youtube.com/watch?v=smworYLyRmg
