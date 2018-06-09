@@ -7,7 +7,7 @@
 
 ## **:paperclip: Clean Code & Solid**
  * [:page_facing_up: Planejamento Sprint 1][Sprint 1 Clean Code]
-   * Resultados
+   * **Resultados**
       * [Allan Nobre][allan-sprint-1]
       * [Henrique][henrique-sprint-1]
       * [Igor Marciano][igor-sprint-1]
