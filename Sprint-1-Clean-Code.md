@@ -14,6 +14,7 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 ||[Metrics.pm]|
 |Igor Gabriel|[CouplingBetweenObjects.pm]|
 ||[Client.pm]|
+|Allan Nobre|[Analizo::Model.pm]|
 
 Em cada arquivo, o integrante especificado deve utilizar uma das duas possíveis soluções para decidir em qual trecho do código serão aplicadas técnicas de clean code. É importante dizer que isso **não** impede o desenvolvedor de alterar outros trechos que não se encaixem nas perspectivas abaixo, caso julgue necessário.
 
@@ -36,3 +37,4 @@ Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum 
 [CouplingBetweenObjects.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Metric/CouplingBetweenObjects.pm
 [EvolutionMatrix.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/EvolutionMatrix.pm
 [Client.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Filter/Client.pm
+[Analizo::Model.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Model.pm
