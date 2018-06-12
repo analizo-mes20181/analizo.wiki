@@ -8,7 +8,7 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 
 | Integrante | Arquivo escolhido |
 |:--:|:--:|
-||[Doxyparse.pm]|
+|Roger Lenke|[Doxyparse.pm]|
 ||[AfferentConnections.pm]|
 ||[EvolutionMatrix.pm]|
 ||[Metrics.pm]|
