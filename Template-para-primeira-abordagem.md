@@ -1,6 +1,6 @@
 ## 1. Resumo da Aplicação
 
-As refatorações podem ser encontradas na branch: [BRANCH].
+As refatorações podem ser encontradas na branch: [BRANCH_NAME].
 
 | Arquivo | Cenário Encontrado | Técnica Aplicada |
 |:--:|:--:|:--:|
