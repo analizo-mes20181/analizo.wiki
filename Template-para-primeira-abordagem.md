@@ -4,7 +4,7 @@ As refatorações podem ser encontradas na branch: [BRANCH].
 
 | Arquivo | Cenário Encontrado | Técnica Aplicada |
 |:--:|:--:|:--:|
-| [Link para o Arquivo] | Ex: Método com Muitos Fluxos Condicionais |
+| [Link para o Arquivo] | Ex: Método com Muitos Fluxos Condicionais | Ex: Métodos como Condicionais |
 | [Link para o Arquivo] | Ex: Método Grande | Ex: Composição de Métodos |
 | ... | ... | ... |
 
