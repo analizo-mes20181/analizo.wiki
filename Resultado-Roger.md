@@ -4,10 +4,10 @@ As refatorações podem ser encontradas na branch: [IS_#12].
 
 | Arquivo | Cenário Encontrado | Técnica Aplicada |
 |:--:|:--:|:--:|
-| [Doxyparse.pm] | Método Grande,  Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Métodos como Condicionais|
-| [Reference.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos|
-| [Definition.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos |
-| [Module.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos |
+| [Doxyparse.pm] | Método Grande,  Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Métodos como Condicionais, Parâmetros como variáveis de instância|
+| [Reference.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa, Muita passagem de parâmetros na classe | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Parâmetros como variáveis de instância|
+| [Definition.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa, Muita passagem de parâmetros na classe | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Parâmetros como variáveis de instância |
+| [Module.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa, Muita passagem de parâmetros na classe | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Parâmetros como variáveis de instância |
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
@@ -34,6 +34,8 @@ Durante toda a refatoração, também foram utilizadas as técnicas de **nomes q
 Uma dificuldade encontrada foi o fato de que cada passo precisa de algumas informações de outros passos para realizar suas operações. Isso poderia ser resolvido com alguma técnica como o **Objeto Centralizador**. No entanto, a falta de conhecimento sobre a estrutura do analizo, assim como a tentativa de manter todas as interfaces da classe Doxyparse, fez com que essa técnica não fosse utilizada.
 
 ### 2.3 Resultados da aplicação
+
+Ao fim da aplicação das técnicas, o número de classes subiu, já que uma única classe gerou outras três classes. O número de métodos também aumentou muito, por conta da composição de métodos utilizada no método ```feed```. O LOC do método ```feed``` diminuiu muito, assim como sua complexidade ciclomática. Porém, esta não diminuiu no código como um todo, sendo, na verdade, extraída para outros pontos do código.
 
 ## 3. Exemplos de Antes e Depois
 
