@@ -148,6 +148,8 @@ sub _extract_module_data {
 }
 ```
 
+A versão final de cada arquivo,  pode ser encontrada na [branch][IS_#12].
+
 
 
 
