@@ -1,12 +1,13 @@
 ## 1. Resumo da Aplicação
 
-As refatorações podem ser encontradas na branch: [BRANCH_NAME].
+As refatorações podem ser encontradas na branch: [IS_#12].
 
 | Arquivo | Cenário Encontrado | Técnica Aplicada |
 |:--:|:--:|:--:|
-| [Link para o Arquivo] | Ex: Método com Muitos Fluxos Condicionais | Ex: Métodos como Condicionais |
-| [Link para o Arquivo] | Ex: Método Grande | Ex: Composição de Métodos |
-| ... | ... | ... |
+| [Doxyparse.pm] | Método Grande,  Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos, Métodos como Condicionais|
+| [Reference.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos|
+| [Definition.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos |
+| [Module.pm] | Método Grande, Método com Muitos Fluxos Condicionais, Classe pouco coesa | **Composição de métodos**, **Evitar estruturas encadeadas**, **Princípio da Responsabilidade Única**, Métodos Explicativos |
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
