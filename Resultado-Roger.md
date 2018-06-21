@@ -25,7 +25,10 @@ Pelo fato do desenvolvedor possuir pouquíssimo conhecimento em relação a ling
 
 A próxima técnica utilizada foi a composição dos diversos fluxos e laços no método ```feed()``` em outros métodos. A utilização desta técnica permitiu com que o método ```feed()``` em si ficasse com um número muito menor de linhas, além de facilitar o entendimento dos diversos passos da extração de dados de um arquivo. Os métodos foram criados utilizando a técnica de **Métodos Explicativos**, com o propósito de encapsular as operações do código, que estavam pouco claras e usavam comentários para a explicação.
 
-Após a composição, ficou fácil observar quais métodos poderiam ser separados em classes para alcançar o **Single Responsability Principle**. Assim, o desenvolvedor, numa abordagem botton-up, criou classes para realizar cada um dos passos da extração de dados do output do doxyparse. Cada classe criada foi então refatorada com as mesmas técnicas do arquivo [Doxyparse.pm], gerando novas classes. Essas classes foram os demais arquivos citados na refatoração, [References.pm], [Definition.pm], [Module.pm].
+Após a composição, ficou fácil observar quais métodos poderiam ser separados em classes para alcançar o **Single Responsability Principle**. Assim, o desenvolvedor, numa abordagem botton-up, criou classes para realizar cada um dos passos da extração de dados do output do doxyparse. 
+
+Cada classe criada foi então refatorada com as mesmas técnicas do arquivo [Doxyparse.pm], gerando novas classes. 
+Essas classes foram os demais arquivos citados na refatoração, [References.pm], [Definition.pm], [Module.pm]. Um problema que aconteceu nessa nova refatoração foi o fato de que existiam muitos parâmetros recebidos no construtor das novas classes que precisavam ser passados para os métodos criados pela composição de métodos. Desta maneira, foi utilizada a técnica de **parâmetros como variável de instância**, de maneira a deixar os métodos mais limpos e sem parâmetros.
 
 Por fim, cada um desses arquivos foi refatorado, utilizando a **composição de métodos** com **métodos explicativos**. Dessa forma, cada passo da extração de dados passou a estar contido numa pequena classe, com poucos passos e uma estrutura de funcionamento mais clara.
 
