@@ -39,5 +39,8 @@ Blablablalba...
 
 
 
-[Link para o Arquivo]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Extractor/Doxyparse.pm
-[BRANCH_NAME]:https://github.com/analizo-mes20181/analizo/tree/IS_%2312
+[Doxyparse.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Extractor/Doxyparse.pm
+[Reference.pm]:https://github.com/analizo-mes20181/analizo/blob/933b0d44d34d8e571787f67393c5901ba42d79d8/lib/Analizo/Extractor/Reference.pm
+[Definition.pm]:https://github.com/analizo-mes20181/analizo/blob/9894e50ce7490d0cb1a27f5fc62d3e0a1bb798cc/lib/Analizo/Extractor/Definition.pm
+[Module.pm]:https://github.com/analizo-mes20181/analizo/blob/dcd435064e5fe28af8118cf336cbcf758b1e9c82/lib/Analizo/Extractor/Module.pm
+[IS_#12]:https://github.com/analizo-mes20181/analizo/tree/IS_%2312
