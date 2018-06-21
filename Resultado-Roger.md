@@ -25,6 +25,16 @@ Pelo fato do desenvolvedor possuir pouquíssimo conhecimento em relação a ling
 
 A próxima técnica utilizada foi a composição dos diversos fluxos e laços no método ```feed()``` em outros métodos. A utilização desta técnica permitiu com que o método ```feed()``` em si ficasse com um número muito menor de linhas, além de facilitar o entendimento dos diversos passos da extração de dados de um arquivo. Os métodos foram criados utilizando a técnica de **Métodos Explicativos**, com o propósito de encapsular as operações do código, que estavam pouco claras e usavam comentários para a explicação.
 
+Após a composição, ficou fácil observar quais métodos poderiam ser separados em classes para alcançar o **Single Responsability Principle**. Assim, o desenvolvedor criou várias classes, uma para realizar cada um dos passos da extração de dados do output do doxyparse. Essas classes foram os demais arquivos citados na refatoração, [References.pm], [Definition.pm], [Module.pm].
+
+Por fim, cada um desses arquivos foi refatorado, utilizando a **composição de métodos** com **métodos explicativos**. Dessa forma, cada passo da extração de dados passou a estar contido numa pequena classe, com poucos passos e uma estrutura de funcionamento mais clara.
+
+Durante toda a refatoração, também foram utilizadas as técnicas de **nomes que revelam a intenção**, com o objetivo de deixar mais clara cada operação dentro da extração de dados.
+
+Uma dificuldade encontrada foi o fato de que cada passo precisa de algumas informações de outros passos para realizar suas operações. Isso poderia ser resolvido com alguma técnica como o **Objeto Centralizador**. No entanto, a falta de conhecimento sobre a estrutura do analizo, assim como a tentativa de manter todas as interfaces da classe Doxyparse, fez com que essa técnica não fosse utilizada.
+
+### 2.3 Resultados da aplicação
+
 ## 3. Exemplos de Antes e Depois
 
 ### 3.1 Feed/Doxyparse.pm 
