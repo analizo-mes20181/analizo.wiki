@@ -30,7 +30,7 @@
 [allan-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Allan-Nobre
 [henrique-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [igor-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Igor-Gabriel
-[lucas-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Lucas-Costa.md
+[lucas-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Lucas-Costa
 [matheus-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [roger-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultado-Roger
 [Template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-primeira-abordagem
