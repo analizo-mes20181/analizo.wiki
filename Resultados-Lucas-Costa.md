@@ -13,7 +13,7 @@ Códigos com técnicas de qualidade aplicadas, são mais fáceis de compreender 
 
 ## 3. Observações
 
-Durante a sprint escolhemos dar atenção a um débito técnico, sobre otimização do cálculo da métrica acc. Em pareamento reconhecemos alguns pontos onde seria aplicado conceitos de SOLID para que o software funcionasse corretamente. 
+Durante a sprint escolhemos dar atenção a um débito técnico, sobre otimização do cálculo da métrica acc. Em pareamento trabalhando na branch [acc perfomance] reconhecemos alguns pontos onde seria aplicado conceitos de SOLID para que o software funcionasse corretamente.
 
 O primeiro ponto foi como os testes da métrica acc, estavam organizados. Dois casos de teste, sendo um composto de 11 asserts e o segundo com 10 asserts. De acordo com o principio de responsabilidade unica, o teste estava verificando muitos pontos de uma vez. A ação foi de modularizar os asserts em semelhança criando mais casos de teste.
 
@@ -25,3 +25,6 @@ O segundo ponto foi de como a métrica acc estava sendo calculada. A métrica er
 [Model.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Model.pm
 
 [branch]:https://github.com/analizo-mes20181/analizo/tree/refact_clean_solid
+
+[acc perfomance]:
+https://github.com/analizo-mes20181/analizo/tree/acc_performance
