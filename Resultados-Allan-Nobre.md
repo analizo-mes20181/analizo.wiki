@@ -17,6 +17,8 @@ Como resultado da aplicação das técnicas para os cenários encontrados na cla
 
 Obteve-se também um número maior de métodos na classe, contudo, essa composição em métodos possibilitou o melhor entendimento do fluxo de criação do grafo como um todo, pois o método estava muito grande, o que dificultava a leitura deste pela falta de informações a respeito dos procedimentos contidos em sua execução. Além disso, a quebra em métodos menores - com nomes extremamente explicativos - removeu as estruturas encadeadas que existiam no método, facilitando a compreensão de como o grafo é construído.
 
+Já sabendo que seria aplicada a composição de métodos, para evitar muita passagem de parâmetros na classe - "graph" seria passado em todos os métodos decompostos -, foi utilizada a instância de um grafo como atributo da classe dentro da construção dele no método refatorado, de modo que evitou a passagem desnecessária do grafo como parâmetro em vários casos.
+
 ## 3. Observações
 
 Foi identificada a possibilidade de aplicação do primeiro princípio do **SOLID**: Single-responsiblity principle no método de criação do Grafo de Referências, de modo que seria criada uma classe _GraphHandler.pm_. Contudo, após uma conversa com o meta-coach Joênio Costa, optou-se por não aplicá-la agora no código por se tratar de uma mudança que poderia afetar muito o funcionamento do Analizo.
