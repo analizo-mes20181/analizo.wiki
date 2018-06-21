@@ -29,7 +29,7 @@
 [Sprint 1 Clean Code]:https://github.com/analizo-mes20181/analizo/wiki/Sprint-1-Clean-Code
 [allan-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Allan-Nobre
 [henrique-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
-[igor-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[igor-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Igor-Gabriel
 [lucas-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [matheus-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [roger-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultado-Roger
