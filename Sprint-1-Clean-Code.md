@@ -9,8 +9,8 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 | Integrante | Arquivo escolhido |
 |:--:|:--:|
 |Roger Lenke|[Doxyparse.pm]|
-|Mateus Andrade e Henrique Dutra|[AfferentConnections.pm]|
-|Mateus Andrade|[EvolutionMatrix.pm]|
+||[AfferentConnections.pm]|
+|Mateus Andrade|[doxyparse.cpp]|
 ||[Metrics.pm]|
 |Igor Gabriel|[CouplingBetweenObjects.pm]|
 |Henrique Dutra|[Client.pm]|
