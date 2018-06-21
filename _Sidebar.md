@@ -27,7 +27,7 @@
 [Planejamento Release 1]:https://github.com/analizo-mes20181/analizo/wiki/Planejamento-Release-1
 [Planejamento Release 2]:https://github.com/analizo-mes20181/analizo/wiki/Planejamento-Release-2
 [Sprint 1 Clean Code]:https://github.com/analizo-mes20181/analizo/wiki/Sprint-1-Clean-Code
-[allan-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[allan-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultados-Allan-Nobre
 [henrique-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [igor-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [lucas-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
