@@ -12,7 +12,7 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 ||[AfferentConnections.pm]|
 |Mateus Andrade|[doxyparse.cpp](https://github.com/analizo/doxyparse/blob/master/addon/doxyparse/doxyparse.cpp)|
 ||[Metrics.pm]|
-|Igor Gabriel|[CouplingBetweenObjects.pm]|
+|Igor Gabriel|ChangeCost.pm|
 |Henrique Dutra|[Client.pm]|
 |Allan Nobre|[Analizo::Model.pm]|
 
@@ -38,3 +38,4 @@ Os desenvolvedores que utilizarem da segunda abordagem devem fazer uso de algum 
 [EvolutionMatrix.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/EvolutionMatrix.pm
 [Client.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Filter/Client.pm
 [Analizo::Model.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Model.pm
+[ChangeCost.pm]:https://github.com/analizo-mes20181/analizo/blob/933b0d44d34d8e571787f67393c5901ba42d79d8/lib/Analizo/GlobalMetric/ChangeCost.pm
