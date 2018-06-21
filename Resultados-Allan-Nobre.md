@@ -21,7 +21,13 @@ Já sabendo que seria aplicada a composição de métodos, para evitar muita pas
 
 ## 3. Observações
 
-Foi identificada a possibilidade de aplicação do primeiro princípio do **SOLID**: Single-responsiblity principle no método de criação do Grafo de Referências, de modo que seria criada uma classe _GraphHandler.pm_. Contudo, após uma conversa com o meta-coach Joênio Costa, optou-se por não aplicá-la agora no código por se tratar de uma mudança que poderia afetar muito o funcionamento do Analizo.
+Durante a sprint escolhemos dar atenção a um débito técnico, sobre otimização do cálculo da métrica acc. Em pareamento reconhecemos alguns pontos onde seria aplicado conceitos de SOLID para que o software funcionasse corretamente.
+
+O primeiro ponto foi como os testes da métrica acc, estavam organizados. Dois casos de teste, sendo um composto de 11 asserts e o segundo com 10 asserts. De acordo com o principio de responsabilidade unica, o teste estava verificando muitos pontos de uma vez. A ação foi de modularizar os asserts em semelhança criando mais casos de teste.
+
+O segundo ponto foi de como a métrica acc estava sendo calculada. A métrica era calculada partindo apenas de uma lista de módulos e suas chamadas, enquanto existe um módulo graph do qual o calculate do acc tem acesso, que disponibiliza informações já calculadas sobre as relações entre módulos, que pode ser usar para calcular a métrica acc. O caso fere então o princípio de não se repetir. A solução foi utilizar do módulo graph para calcular o acc.
+
+Foi identificada, também, a possibilidade de aplicação do primeiro princípio do **SOLID**: Single-responsiblity principle no método de criação do Grafo de Referências, de modo que seria criada uma classe _GraphHandler.pm_. Contudo, após uma conversa com o meta-coach Joênio Costa, optou-se por não aplicá-la agora no código por se tratar de uma mudança que poderia afetar muito o funcionamento do Analizo.
 
 Outro fator que restringiu a aplicação deste princípio neste ponto foi o grande acoplamento que iria surgir entre a Classe _Model.pm_ e a possível _GraphHandler.pm_, de modo que demandaria uma alteração muito grande na estrutura de métricas do Analizo para tornar esse acoplamento justificável, possibilitando que outros módulos deste software se aproveitassem dessa mudança.
 
