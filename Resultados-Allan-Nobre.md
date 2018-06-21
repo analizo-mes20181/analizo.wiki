@@ -9,10 +9,13 @@ As refatorações podem ser encontradas na branch: [IS_#13].
 | [Model.pm] | Muita Passagem de Parâmetros na Classe | Parâmetros como Variável de Instância |
 | [Model.pm] | Método Grande | Composição de Métodos e Métodos Explicativos |
 | [Model.pm] | Método com Muitos Fluxos Condicionais | Evitar Estruturas Encadeadas |
+| [AfferentConnections.t] | Classe Pouco Coesa | Princípio da Responsabilidade Única |
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
-Como resultado da aplicação das técnicas para os cenários encontrados
+Como resultado da aplicação das técnicas para os cenários encontrados na classe _Model.pm_, obteve-se a melhoria dos nomes dos antigo método "graph" se tornando melhores de serem lidos, entendidos e auto-explicativos, possibilitando uma melhor leitura do código.
+
+Obteve-se também um número maior de métodos na classe, contudo, essa composição em métodos possibilitou o melhor entendimento do fluxo de criação do grafo como um todo, pois o método estava muito grande, o que dificultava a leitura deste pela falta de informações a respeito dos procedimentos contidos em sua execução. Além disso, a quebra em métodos menores - com nomes extremamente explicativos - removeu as estruturas encadeadas que existiam no método, facilitando a compreensão de como o grafo é construído.
 
 ## 3. Observações
 
@@ -23,5 +26,6 @@ Outro fator que restringiu a aplicação deste princípio neste ponto foi o gran
 Dessa forma, a perspectiva futura para o Analizo é utilizar uma classe que tome conta da criação desse grafo, de modo que possa ser construído de forma mais completa para que outras métricas possam utilizar dados provindos da execução de concepção deste.
 
 
+[AfferentConnections.t]:https://github.com/analizo-mes20181/analizo/blob/master/t/Analizo/Metric/AfferentConnections.t
 [Model.pm]:https://github.com/analizo-mes20181/analizo/blob/master/lib/Analizo/Model.pm
 [IS_#13]:https://github.com/analizo-mes20181/analizo/tree/IS_%2313
