@@ -63,15 +63,75 @@ if ($self->_has_conditional_paths($definition_reference)) {
 }
 ```
 
-### 3.2 Método/Arquivo Y
+### 3.2 Feed/Doxyparse.pm
 
 * Antes:
 
-`Código`
+```perl
+sub feed {
+  my ($self, $doxyparse_output, $line) = @_;
+  my $yaml = undef;
+  eval { $yaml = Load($doxyparse_output) };
+  if ($@) {
+    die $!;
+  }
+  foreach my $full_filename (sort keys %$yaml) {
+
+    # current file declaration
+    my $file = _strip_current_directory($full_filename);
+    $self->current_file($file);
+    $self->_add_file($file);
+
+    # [...]
+
+    # line 142
+}
+```
 
 * Depois:
 
-`Código`
+```perl
+sub feed {
+  my ($self, $doxyparse_output, $line) = @_;
+  my $yaml = undef;
+  eval { $yaml = Load($doxyparse_output) };
+  if ($@) {
+    die $!;
+  }
+  foreach my $full_filename (sort keys %$yaml) {
+
+    # current file declaration
+    my $file = _strip_current_directory($full_filename);
+    $self->current_file($file);
+    $self->_add_file($file);
+
+    $self->_extract_file_data($yaml, $full_filename);
+  }
+}
+
+sub _extract_file_data {
+  my ($self, $yaml, $full_filename) = @_;
+    
+  # current module declaration
+  foreach my $module (keys %{$yaml->{$full_filename}}) {
+    $self->_extract_module_data($yaml, $full_filename, $module);
+  }
+}
+
+sub _extract_module_data {
+  my ($self, $yaml, $full_filename, $module) = @_;
+
+  my $modulename = _file_to_module($module);
+
+  my $module_reference = $yaml->{$full_filename}->{$module};
+
+  next if $self->_is_module_defined($module_reference) && 
+    not $self->_is_module_mapped_as_hash($module_reference);
+  $self->current_module($modulename);
+  $self->_cpp_hack($modulename);
+  # [...]
+}
+```
 
 
 
