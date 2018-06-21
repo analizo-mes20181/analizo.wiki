@@ -5,6 +5,7 @@ As refatorações podem ser encontradas na branch: [CleanCode].
 | Arquivo | Cenário Encontrado | Técnica Aplicada |
 |:--:|:--:|:--:|
 | [ChangeCost.pm] | Nome de variáveis não explicativo | Mudar nome da variável para nome significativo |
+| [ChangeCost.pm] | Nome de funções não explicativo | Mudar nome da função para nome significativo |
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
