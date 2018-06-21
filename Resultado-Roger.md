@@ -23,6 +23,8 @@ Além disso, possuia 101 linhas, com várias estruturas encadeadas e laços nela
 
 Pelo fato do desenvolvedor possuir pouquíssimo conhecimento em relação a linguagem Perl, a primeira técnica utilizada no arquivo foi a técnica de **Métodos como condicionais**, que consiste em substituir as estruturas condicionais por um método que explica o objetivo da condição. Essa técnica foi de fácil aplicação e de pouco risco, já que a modificação no código é pequena. No entanto, a aplicação da técnica torna o entendimento do método muito maior, de maneira que as condições responsáveis por controlar os diferentes fluxos ficam muito evidentes.
 
+A próxima técnica utilizada foi a composição dos diversos fluxos e laços no método ```feed()``` em outros métodos. A utilização desta técnica permitiu com que o método ```feed()``` em si ficasse com um número muito menor de linhas, além de facilitar o entendimento dos diversos passos da extração de dados de um arquivo. Os métodos foram criados utilizando a técnica de **Métodos Explicativos**, com o propósito de encapsular as operações do código, que estavam pouco claras e usavam comentários para a explicação.
+
 ## 3. Exemplos de Antes e Depois
 
 ### 3.1 Feed/Doxyparse.pm 
