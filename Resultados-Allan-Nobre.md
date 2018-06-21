@@ -12,7 +12,7 @@ As refatorações podem ser encontradas na branch: [IS_#13].
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
-Blablablalba...
+Como resultado da aplicação das técnicas para os cenários encontrados
 
 ## 3. Observações
 
