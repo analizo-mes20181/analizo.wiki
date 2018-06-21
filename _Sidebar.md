@@ -32,6 +32,6 @@
 [igor-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [lucas-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
 [matheus-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
-[roger-sprint-1]:https://www.youtube.com/watch?v=mQPeEtncWuo
+[roger-sprint-1]:https://github.com/analizo-mes20181/analizo/wiki/Resultado-Roger
 [Template para primeira abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-primeira-abordagem
 [Template para segunda abordagem]:https://github.com/analizo-mes20181/analizo/wiki/Template-para-segunda-abordagem
