@@ -7,7 +7,6 @@ As refatorações podem ser encontradas na branch: [[clean_code_apply](https://g
 | [doxyparse.cpp](https://github.com/analizo-mes20181/doxyparse/blob/clean_code_apply/addon/doxyparse/doxyparse.cpp) | Tratamento de erros com condicionais | Uso de tratamento de exceção |
 | [doxyparse.cpp](https://github.com/analizo-mes20181/doxyparse/blob/clean_code_apply/addon/doxyparse/doxyparse.cpp) | Grande número de argumentos em uma condicional | Uso de métodos como condicionais |
 | [doxyparse.cpp](https://github.com/analizo-mes20181/doxyparse/blob/clean_code_apply/addon/doxyparse/doxyparse.cpp) | Condicionais para o retorno da função e grande número de argumentos em uma condicional | Cláusulas Guarda e uso de métodos como condicionais |
-| ... | ... | ... |
 
 ## 2. Resultados da Aplicação do Clean Code/SOLID
 
