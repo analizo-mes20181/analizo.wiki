@@ -9,9 +9,7 @@ A equipe optou por escolher seis arquivos do código fonte do analizo para poder
 | Integrante | Arquivo escolhido |
 |:--:|:--:|
 |Roger Lenke|[Doxyparse.pm]|
-||[AfferentConnections.pm]|
 |Mateus Andrade|[doxyparse.cpp](https://github.com/analizo/doxyparse/blob/master/addon/doxyparse/doxyparse.cpp)|
-||[Metrics.pm]|
 |Igor Gabriel|[ChangeCost.pm]|
 |Henrique Dutra|[Client.pm]|
 |Allan Nobre|[Analizo::Model.pm]|
