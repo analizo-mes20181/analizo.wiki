@@ -4,6 +4,7 @@
  * [:page_facing_up: Política de Branchs][Política de Branchs]
  * [:page_facing_up: Planejamento Release 1][Planejamento Release 1]
  * [:page_facing_up: Planejamento Release 2][Planejamento Release 2]
+ * [Apresentação Final (Slides)](https://docs.google.com/presentation/d/1JpvazZHrJVvd4lNxqfYqsQhGlri5fLwm2AXE9IasHxA/edit?usp=sharing)
 
 ---
 
